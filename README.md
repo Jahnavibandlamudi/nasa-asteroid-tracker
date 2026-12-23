@@ -22,11 +22,12 @@ The dashboard combines astronomical data processing, API integration, interactiv
 
 ## 📸 Dashboard Preview
 
-<!-- Replace this section with your dashboard screenshot or GIF -->
+<img width="941" height="488" alt="image" src="https://github.com/user-attachments/assets/51df0f6d-6df7-4b49-b777-4899101bfb56" />
 
-![Dashboard preview](https://placehold.co/1200x500/080e1c/94b8ff?text=Orbit+Atlas+%7C+Near-Earth+Observatory)
+<img width="1844" height="974" alt="Recording 2026-12-23 112442" src="https://github.com/user-attachments/assets/987af116-2263-4788-9efb-37aa10540d74" />
 
-*Add a screenshot or GIF of your running dashboard here.*
+
+
 
 ---
 
